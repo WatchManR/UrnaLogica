@@ -1,0 +1,135 @@
+{
+  "GeradoEm": "2026-11-21T14:36:27.2248031+00:00",
+  "Ambiente": "Debian GNU/Linux 13 (trixie); .NET 8.0.34; X64; configura\u00E7\u00E3o=Release; processadores l\u00F3gicos=9; repeti\u00E7\u00F5es=3; coleta t\u00E9cnica desligada; aquecimento anterior \u00E0s medi\u00E7\u00F5es; tempo m\u00E9dio em ms.",
+  "Verificacoes": 3763,
+  "Grupos": [
+    "Registros e ordena\u00E7\u00E3o",
+    "Crit\u00E9rios alternativos e preserva\u00E7\u00E3o do vetor",
+    "Fila, pilha e lista ligada",
+    "AVL e quatro tipos de rota\u00E7\u00E3o",
+    "Triagem, conserva\u00E7\u00E3o e desfazer",
+    "Grafo e regras das portas",
+    "BFS, DFS, estados e reprodu\u00E7\u00E3o",
+    "Integra\u00E7\u00E3o das cinco etapas"
+  ],
+  "Buscas": [
+    {
+      "Cenario": "Prototipo",
+      "Algoritmo": "BFS",
+      "Movimentos": 5,
+      "Visitados": 13,
+      "Descobertos": 13,
+      "Pico": 4,
+      "AlturaAvl": 4,
+      "Rotacoes": 6,
+      "MediaMs": 0.0134
+    },
+    {
+      "Cenario": "Prototipo",
+      "Algoritmo": "DFS",
+      "Movimentos": 5,
+      "Visitados": 13,
+      "Descobertos": 13,
+      "Pico": 6,
+      "AlturaAvl": 4,
+      "Rotacoes": 8,
+      "MediaMs": 0.01476666666666667
+    },
+    {
+      "Cenario": "Ampliado",
+      "Algoritmo": "BFS",
+      "Movimentos": 6,
+      "Visitados": 66,
+      "Descobertos": 81,
+      "Pico": 23,
+      "AlturaAvl": 7,
+      "Rotacoes": 52,
+      "MediaMs": 0.16293333333333335
+    },
+    {
+      "Cenario": "Ampliado",
+      "Algoritmo": "DFS",
+      "Movimentos": 12,
+      "Visitados": 58,
+      "Descobertos": 58,
+      "Pico": 13,
+      "AlturaAvl": 7,
+      "Rotacoes": 39,
+      "MediaMs": 0.09833333333333333
+    }
+  ],
+  "Ordenacoes": [
+    {
+      "Tamanho": 20,
+      "Algoritmo": "BubbleSort",
+      "Comparacoes": 184,
+      "Movimentacoes": 300,
+      "MediaMs": 0.015533333333333335,
+      "Seed": 2042
+    },
+    {
+      "Tamanho": 20,
+      "Algoritmo": "MergeSort",
+      "Comparacoes": 63,
+      "Movimentacoes": 176,
+      "MediaMs": 0.0065,
+      "Seed": 2042
+    },
+    {
+      "Tamanho": 20,
+      "Algoritmo": "QuickSort",
+      "Comparacoes": 119,
+      "Movimentacoes": 66,
+      "MediaMs": 0.01693333333333333,
+      "Seed": 2042
+    },
+    {
+      "Tamanho": 100,
+      "Algoritmo": "BubbleSort",
+      "Comparacoes": 4922,
+      "Movimentacoes": 7581,
+      "MediaMs": 0.9716666666666668,
+      "Seed": 2042
+    },
+    {
+      "Tamanho": 100,
+      "Algoritmo": "MergeSort",
+      "Comparacoes": 552,
+      "Movimentacoes": 1344,
+      "MediaMs": 0.04196666666666667,
+      "Seed": 2042
+    },
+    {
+      "Tamanho": 100,
+      "Algoritmo": "QuickSort",
+      "Comparacoes": 830,
+      "Movimentacoes": 456,
+      "MediaMs": 0.050133333333333335,
+      "Seed": 2042
+    },
+    {
+      "Tamanho": 500,
+      "Algoritmo": "BubbleSort",
+      "Comparacoes": 124315,
+      "Movimentacoes": 193581,
+      "MediaMs": 5.121966666666666,
+      "Seed": 2042
+    },
+    {
+      "Tamanho": 500,
+      "Algoritmo": "MergeSort",
+      "Comparacoes": 3846,
+      "Movimentacoes": 8976,
+      "MediaMs": 0.32466666666666666,
+      "Seed": 2042
+    },
+    {
+      "Tamanho": 500,
+      "Algoritmo": "QuickSort",
+      "Comparacoes": 5980,
+      "Movimentacoes": 3228,
+      "MediaMs": 0.34236666666666665,
+      "Seed": 2042
+    }
+  ]
+}

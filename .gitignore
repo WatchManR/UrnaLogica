@@ -1,0 +1,14 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Compilação .NET
+**/bin/
+**/obj/
+TestResults/
+
+# Arquivos locais e pacotes
+output/
+*.zip
+*.bundle
