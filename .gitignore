@@ -12,3 +12,4 @@ TestResults/
 output/
 *.zip
 *.bundle
+/distribuicao/UrnaLogica-Windows-x64
