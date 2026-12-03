@@ -82,6 +82,7 @@ internal sealed partial class JanelaPrincipal : Form
                 ExibirRotacao(registro);
         };
         raiz.Controls.Add(registros, 0, 2);
+        ConstruirInstrucoes(abas);
         ConstruirArquivo(abas);
         ConstruirTriagem(abas);
 
@@ -129,17 +130,20 @@ internal sealed partial class JanelaPrincipal : Form
         grade.Controls.Add(rodape, 0, 1);
         ConstruirCofre(abas);
         ConstruirAuditoria(abas);
-        ConstruirInstrucoes(abas);
         var menu = new MenuStrip();
         var jogarMenu = new ToolStripMenuItem("Jogar");
         var resolverMenu = new ToolStripMenuItem("Resolver");
-        var instrucoesMenu = new ToolStripMenuItem("Instruções");
+        var instrucoesMenu = new ToolStripMenuItem("Informações");
         var resultadosMenu = new ToolStripMenuItem("Resultados");
         var sairMenu = new ToolStripMenuItem("Sair");
-        jogarMenu.Click += (_, _) => abas.SelectedIndex = 0;
-        resolverMenu.Click += (_, _) => { abas.SelectedIndex = 2; IniciarDemo(); };
-        instrucoesMenu.Click += (_, _) => abas.SelectedIndex = 5;
-        resultadosMenu.Click += (_, _) => abas.SelectedIndex = 4;
+        jogarMenu.Click += (_, _) => abas.SelectedIndex = 1;
+        resolverMenu.Click += (_, _) => 
+        {
+            abas.SelectedIndex = 3; 
+            IniciarDemo(); 
+        };
+        instrucoesMenu.Click += (_, _) => abas.SelectedIndex = 0;
+        resultadosMenu.Click += (_, _) => abas.SelectedIndex = 5;
         sairMenu.Click += (_, _) => Close();
         menu.Items.AddRange([jogarMenu, resolverMenu, instrucoesMenu, resultadosMenu, sairMenu]);
         MainMenuStrip = menu;

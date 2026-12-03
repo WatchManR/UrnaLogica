@@ -339,12 +339,15 @@ internal sealed partial class JanelaPrincipal
 
     private static void ConstruirInstrucoes(TabControl abas)
     {
-        var pagina = new TabPage("Instruções");
+        var pagina = new TabPage("Informações");
         abas.TabPages.Add(pagina);
         pagina.Controls.Add(new TextBox
         {
             Dock = DockStyle.Fill, Multiline = true, ReadOnly = true, ScrollBars = ScrollBars.Vertical,
             Font = new Font("Segoe UI", 12), Text =
+                "Aluno: Jayro Duque\r\n" +
+                "Curso: Mestrado Profissional em Computação Aplicada\r\n" +
+                "Disciplina: Estruturas de Dados e Análise de Algoritmos\r\n\r\n\r\n\r\n" +
                 "VERÍDIA · 2042\r\n\r\n" +
                 "Você é um Analista de Integridade. Recupere quatro selos e peça a auditoria final para obter o quinto.\r\n\r\n" +
                 "1. Ordene o lote por zona, seção e horário. Experimente os três algoritmos.\r\n\r\n" +
